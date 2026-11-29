@@ -176,6 +176,7 @@ jobs:
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v6
+          retention-days: 7
         with:
           name: android-apk-${{ steps.meta.outputs.version }}
           path: release/
